@@ -19,7 +19,7 @@ The Analytical Toolkits for Integrative 'Omics (ATiOmics): Metabolome and Microb
        * The plot (PDF file) and distance matrix (CSV file) are downloadable.
    * Metabolome data
        * For the run, select the "Ordination Method" (default="PCA").
-       * After the run, you can plot the data.
+       * After the run, you can plot the data. For example: ![Metabolome PCA](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Metabolome-PCA.jpg)
        * The distance matrix (CSV file) and plot (PDF file) are downloadable.
 ### 4. Difference analysis
    * Microbiome data
