@@ -15,8 +15,7 @@ The Analytical Toolkits for Integrative 'Omics (ATiOmics): Metabolome and Microb
    * Microbiome data
        * Before the run, you should select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus. 
        * For the run, select the "Distance Matrix" (default="Bray-Curtis") and "Ordination Method" (default="PCoA").
-       * After the run, you can plot the data. 
-![Microbiome PCoA](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbiome-PCoA.jpg)
+       * After the run, you can plot the data. ![Microbiome PCoA](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbiome-PCoA.jpg)
        * The distance matrix (CSV file) and plot (PDF file) are downloadable.
    * Metabolome data
        * For the run, select the "Ordination Method" (default="PCA").
