@@ -41,7 +41,7 @@ The Analytical Toolkits for Integrative 'Omics (ATiOmics): Metabolome and Microb
        * For the run, select the "Test by" variable and "Method" (default="Random forest"), as well as parameters for machine learning (For example, setting of set.seed, ntree, importance, proximity etc).
        * After the run, you can show and plot the "Model fit", "Error vs Tree", "Importance", and "Proximity". 
        * The data (CSV file) and plot (PDF file) are downloadable.
-### 6. Association analysis 
+### 6. Integrative analysis 
    * Select the "Test by" variable and set up "p-value cut-off" and "Fold change cut-off" for Metabolome data.
    * Select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus for Microbiome data, as well as set up "p-value cut-off" and "Fold change cut-off".
    * Select the integrative analysis "Correlation of Microbiome and Metabolome". You can set up the "Method" for correlation analysis, "Limit superPath" of metabolome, "Limit phylum" of microbiome.
