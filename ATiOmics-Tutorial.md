@@ -45,5 +45,5 @@ The Analytical Toolkits for Integrative 'Omics (ATiOmics): Metabolome and Microb
    * Select the "Test by" variable and set up "p-value cut-off" and "Fold change cut-off" for Metabolome data.
    * Select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus for Microbiome data, as well as set up "p-value cut-off" and "Fold change cut-off".
    * Select the integrative analysis "Correlation of Microbiome and Metabolome". You can set up the "Method" for correlation analysis, "Limit superPath" of metabolome, "Limit phylum" of microbiome.
-   * After the run, you can plot the "Heatmap" of the correlation coefficients.
+   * After the run, you can plot the "Heatmap" of the correlation coefficients. ![Integrative](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Integrative.jpg)
    * The data (CSV file) and plot (PDF file) are downloadable.
