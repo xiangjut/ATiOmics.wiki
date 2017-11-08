@@ -25,7 +25,7 @@ The Analytical Toolkits for Integrative 'Omics (ATiOmics): Metabolome and Microb
    * Microbiome data
        * Before the run, you should select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus. 
        * For the run, select the "Test by" variable and cut-offs,such "p-value cut-off" and "Fold change cut-off" .
-       * After the run, you can plot the difference analyses in "Heat map", "Box plot", "Line plot", and "Volcano plot". 
+       * After the run, you can plot the difference analyses in "Heat map", "Box plot", "Line plot", and "Volcano plot". ![Microbiome difference](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbiome-difference.jpg) 
        * The data (CSV file) and plot (PDF file) are downloadable.
    * Metabolome data
        * For the run, select the "Test by" variable and cut-offs,such "p-value cut-off" and "Fold change cut-off" .
