@@ -4,9 +4,9 @@ The Analytical Toolkits for Integrative 'Omics (ATiOmics): Metabolome and Microb
 
 ## Tutorial
 ### 1. File format
-   * Metabolome file: A tab-separated file with rows of taxon (full taxonomy information, such as "Bacteria;Actinobacteria;Actinobacteria;Actinomycetales;Corynebacteriaceae;Corynebacterium") and columns of samples ("sample_ID"). The data can be relative abundance or reads count. Example: the file "metabolome_data.txt".
+   * Metabolome file: A tab-separated file with rows of taxon (full taxonomy information, such as "Bacteria;Actinobacteria;Actinobacteria;Actinomycetales;Corynebacteriaceae;Corynebacterium") and columns of samples ("sample_ID"). The data can be relative abundance or reads count. Example: the file "metabolome_data.txt" .
    * Microbiome file: A tab-separated file with rows of metabolites (full pathway information, such as "Lipid;Fatty Acid, Branched;15-methylpalmitate") and columns of samples ("sample_ID"). Example: the file "microbiome_data.txt".
-   * Meta data: A tab-separated file with rows of samples ("Sample_ID")  and columns of meta data. Example: the file "meta_data.txt".
+   * Meta data: A tab-separated file with rows of samples ("Sample_ID")  and columns of meta data. Example: the file "meta_data.txt". 
 
 ### 2. File uploading
    * Upload all files with right format from you computer. Wait until "Upload complete" show up.
