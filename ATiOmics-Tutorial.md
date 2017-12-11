@@ -25,22 +25,27 @@ The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Micro
    * Microbiome data
        * Before the run, you should select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus. 
        * For the run, select the "Test by" variable and cut-offs,such "p-value cut-off" and "Fold change cut-off" .
-       * After the run, you can plot the difference analyses in "Heat map", "Box plot", "Line plot", and "Volcano plot". For example: ![Microbiome difference](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbiome-difference.jpg) 
+       * After the run, you can plot the difference analyses in "Heat map", "Box plot", "Line plot", and "Volcano plot".                         
        * The data (CSV file) and plot (PDF file) are downloadable.
+       * Example: Microbiome difference analysis. ![Microbiome difference](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbiome-difference.jpg) 
+
    * Metabolome data
        * For the run, select the "Test by" variable and cut-offs,such "p-value cut-off" and "Fold change cut-off" .
-       * After the run, you can plot the difference analyses in "Heat map", "Box plot", "Line plot", and "Volcano plot". For example: ![Metabolome difference](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Metabolome-difference.jpg)
+       * After the run, you can plot the difference analyses in "Heat map", "Box plot", "Line plot", and "Volcano plot". 
        * The data (CSV file) are plot (PDF file) are downloadable.
+       * Example: Metabolome difference analysis. ![Metabolome difference](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Metabolome-difference.jpg)
 ### 5. Machine learning
    * Microbiome data
        * Before the run, you should select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus. 
-       * For the run, select the "Test by" variable and "Method" (default="Random forest"), as well as parameters for machine learning (For example, setting of set.seed, ntree, importance, proximity etc).
-       * After the run, you can show and plot the "Model fit", "Error vs Tree", "Importance", and "Proximity". For example: ![Microbiome ML](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbioime-machinelearning.jpg)
+       * For the run, select the "Test by" variable and "Method" (default="Random forest"), as well as parameters for machine learning: set.seed (default = 151), ntree (default = 1000), importance (default=TRUE), proximity (default = TRUE), keep.forest (default = FALSE).
+       * After the run, you can show and plot the "Model fit", "Error vs Tree", "Importance", and "Proximity". 
        * The data (CSV file) and plot (PDF file) are downloadable.
+       * Example: Microbiome machine learning. ![Microbiome ML](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbioime-machinelearning.jpg)
    * Metabolome data
-       * For the run, select the "Test by" variable and "Method" (default="Random forest"), as well as parameters for machine learning (For example, setting of set.seed, ntree, importance, proximity etc).
-       * After the run, you can show and plot the "Model fit", "Error vs Tree", "Importance", and "Proximity". For example: ![Microbiome ML](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Metabolome-machinelearning.jpg)
+       * For the run, select the "Test by" variable and "Method" (default="Random forest"), as well as parameters for machine learning: set.seed (default = 151), ntree (default = 1000), importance (default=TRUE), proximity (default = TRUE), keep.forest (default = FALSE).
+       * After the run, you can show and plot the "Model fit", "Error vs Tree", "Importance", and "Proximity".
        * The data (CSV file) and plot (PDF file) are downloadable.
+       * Example: Metabolome machine learning. ![Microbiome ML](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Metabolome-machinelearning.jpg)
 ### 6. Integrative analysis 
    * Association analysis of Metabolome and Microbiome
        * Select the tool bar "Association analysis - Metabolome and Microbiome".
