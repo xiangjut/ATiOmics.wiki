@@ -1,6 +1,6 @@
-## Welcome to the ATiOmics wiki!
+## Welcome to the wiki of the ATiOmics of Metabolome and Microbiome!
 
-The Analytical Toolkits for Integrative 'Omics (ATiOmics): Metabolome and Microbiome, or ATiOmics-MM, were developed for integrating and analyzing high dimensional microbiome and metabolome data encountered in areas of medicine and biomedical researches. The toolkits include ordination analysis, difference analysis, association analysis and machine learnings.
+The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Microbiome, or ATiOmics-MM, were developed for integrating and analyzing high dimensional microbiome and metabolome data encountered in areas of medicine and biomedical researches. The toolkit include ordination analysis, difference analysis, association analysis and machine learning.
 
 ## Tutorial
 ### 1. File format
