@@ -68,6 +68,5 @@ The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Micro
            * "Importance" plot top X predictors that are significant to the responsor.
            * "Importance" plot the proximity of the samples.
            * The data (CSV file) and plot (PDF file) are downloadable.
-
-
-
+           * Example1: Microbiome as predictor, and metabolite as responsor. ![Integrative](https://github.com/xiangjut/ATiOmics/blob/master/EXMP-Microbiome2Metabolome.MachineLearning.jpg)
+           * Example2: Metabolome as predictor, and microbe as responsor. ![Integrative](https://github.com/xiangjut/ATiOmics/blob/master/EXMP-Metabolome2Microbiome.MachineLearning.jpg)
