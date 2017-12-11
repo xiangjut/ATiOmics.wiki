@@ -15,12 +15,14 @@ The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Micro
    * Microbiome data
        * Before the run, you should select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus. 
        * For the run, select the "Distance Matrix" (default="Bray-Curtis") and "Ordination Method" (default="PCoA").
-       * After the run, you can plot the data. For example: ![Microbiome PCoA](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbiome-PCoA.jpg)
+       * After the run, you can plot the data.
        * The plot (PDF file) and distance matrix (CSV file) are downloadable.
+       * Example: PCA plot of microbiome. ![Microbiome PCoA](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbiome-PCoA.jpg)
    * Metabolome data
        * For the run, select the "Ordination Method" (default="PCA").
-       * After the run, you can plot the data. For example: ![Metabolome PCA](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Metabolome-PCA.jpg)
+       * After the run, you can plot the data. 
        * The distance matrix (CSV file) and plot (PDF file) are downloadable.
+       * Example: PCA plot of metabolome. ![Metabolome PCA](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Metabolome-PCA.jpg)
 ### 4. Difference analysis
    * Microbiome data
        * Before the run, you should select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus. 
@@ -28,7 +30,6 @@ The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Micro
        * After the run, you can plot the difference analyses in "Heat map", "Box plot", "Line plot", and "Volcano plot".                         
        * The data (CSV file) and plot (PDF file) are downloadable.
        * Example: Microbiome difference analysis. ![Microbiome difference](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Microbiome-difference.jpg) 
-
    * Metabolome data
        * For the run, select the "Test by" variable and cut-offs,such "p-value cut-off" and "Fold change cut-off" .
        * After the run, you can plot the difference analyses in "Heat map", "Box plot", "Line plot", and "Volcano plot". 
@@ -51,9 +52,10 @@ The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Micro
        * Select the tool bar "Association analysis - Metabolome and Microbiome".
        * Select the "Test by" variable and set up "p-value cut-off" and "Fold change cut-off" for Metabolome data.
        * Select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus for Microbiome data, as well as set up "p-value cut-off" and "Fold change cut-off".
-       * Select the integrative analysis "Correlation of Microbiome and Metabolome". You can set up the "Method" for correlation analysis, "Limit superPath" of metabolome, "Limit phylum" of microbiome.
-       * After the run, you can plot the "Heatmap" of the correlation coefficients. For example: ![Integrative](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Integrative.jpg)
+       * Select the integrative analysis "Correlation of Microbiome and Metabolome". You can set up the "Method" for correlation analysis ("spearman","pearson","kendall"), "Limit superPath" of metabolome, "Limit phylum" of microbiome.
+       * After the run, you can plot the "Heatmap" of the correlation coefficients.
        * The data (CSV file) and plot (PDF file) are downloadable.
+       * Example: Heatmap of metabolome and microbiome correlation coefficients. ![Integrative](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Integrative.jpg)
    * Inter-'Omics Machine learning of Metabolome and Microbiome
        * Select the tool bar "Machine Learning - Metabolome and Microbiome".
        * Metabolome Data
