@@ -43,9 +43,24 @@ The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Micro
        * The data (CSV file) and plot (PDF file) are downloadable.
 ### 6. Integrative analysis 
    * Association analysis of Metabolome and Microbiome
+       * Select the tool bar "Association analysis - Metabolome and Microbiome".
        * Select the "Test by" variable and set up "p-value cut-off" and "Fold change cut-off" for Metabolome data.
        * Select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus for Microbiome data, as well as set up "p-value cut-off" and "Fold change cut-off".
        * Select the integrative analysis "Correlation of Microbiome and Metabolome". You can set up the "Method" for correlation analysis, "Limit superPath" of metabolome, "Limit phylum" of microbiome.
        * After the run, you can plot the "Heatmap" of the correlation coefficients. For example: ![Integrative](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Integrative.jpg)
        * The data (CSV file) and plot (PDF file) are downloadable.
    * Inter-'Omics Machine learning of Metabolome and Microbiome
+       * Select the tool bar "Machine Learning - Metabolome and Microbiome".
+       * Metabolome Data
+           * Select the "Test by" variable and set up "p-value cut-off" and "Fold change cut-off".
+       * Microbiome Data
+           * Select the "Data Type" of your microbiome data, and the "Taxa Level"; and set up "p-value cut-off" and "Fold change cut-off".
+       * Machine learning
+           * Select Machine Learning (ML) Method ("Random Forest" as an example).
+           * Select "Responsor Data" (default="Metabolome"). If you pick Metabolome as responsor data, then the predictor data is Microbiome, and vice versa.
+           * You can set up a limit of the super pathways of metabolome responsor, and phylum of microbiome responsor.
+           * Select the "Response factor", a metabolite of metabolome or a bacteria of microbiome.
+           * Parameters setting for Random Forest: set.seed (default = 151), ntree (default = 1000), importance (default=TRUE), proximity (default = TRUE), keep.forest (default = FALSE).
+       * Data output/plot
+
+
