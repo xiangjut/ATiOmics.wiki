@@ -42,8 +42,10 @@ The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Micro
        * After the run, you can show and plot the "Model fit", "Error vs Tree", "Importance", and "Proximity". For example: ![Microbiome ML](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Metabolome-machinelearning.jpg)
        * The data (CSV file) and plot (PDF file) are downloadable.
 ### 6. Integrative analysis 
-   * Select the "Test by" variable and set up "p-value cut-off" and "Fold change cut-off" for Metabolome data.
-   * Select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus for Microbiome data, as well as set up "p-value cut-off" and "Fold change cut-off".
-   * Select the integrative analysis "Correlation of Microbiome and Metabolome". You can set up the "Method" for correlation analysis, "Limit superPath" of metabolome, "Limit phylum" of microbiome.
-   * After the run, you can plot the "Heatmap" of the correlation coefficients. For example: ![Integrative](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Integrative.jpg)
-   * The data (CSV file) and plot (PDF file) are downloadable.
+   * Association analysis of Metabolome and Microbiome
+       * Select the "Test by" variable and set up "p-value cut-off" and "Fold change cut-off" for Metabolome data.
+       * Select the "Data type" that matches your uploaded file, and the "Taxon Level" on which you what to focus for Microbiome data, as well as set up "p-value cut-off" and "Fold change cut-off".
+       * Select the integrative analysis "Correlation of Microbiome and Metabolome". You can set up the "Method" for correlation analysis, "Limit superPath" of metabolome, "Limit phylum" of microbiome.
+       * After the run, you can plot the "Heatmap" of the correlation coefficients. For example: ![Integrative](https://github.com/xiangjut/ATiOmics/blob/master/Exmp-Integrative.jpg)
+       * The data (CSV file) and plot (PDF file) are downloadable.
+   * Inter-'Omics Machine learning of Metabolome and Microbiome
