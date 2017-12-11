@@ -1,4 +1,4 @@
-# ## Welcome to the wiki of the ATiOmics of Metabolome and Microbiome!
+## Welcome to the wiki of the ATiOmics of Metabolome and Microbiome!
 
 The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Microbiome, or ATiOmics-MM, were developed for integrating and analyzing high dimensional microbiome and metabolome data encountered in areas of medicine and biomedical researches. The toolkit include ordination analysis, difference analysis, association analysis and machine learning.
 
@@ -62,6 +62,12 @@ The Analytical Toolkit for Integrative 'Omics (ATiOmics) of Metabolome and Micro
            * Select the "Response factor", a metabolite of metabolome or a bacteria of microbiome.
            * Parameters setting for Random Forest: set.seed (default = 151), ntree (default = 1000), importance (default=TRUE), proximity (default = TRUE), keep.forest (default = FALSE).
        * Data output/plot
+           * You can output the "Model Fit", plots of "Error vs Tree", "Importance", "Proximity".
+           * "Model Fit" report the statistical count of the model, including "Permutation test" and "Cross-validation".
+           * "Error vs Tree" plot errors against the number of tree.
+           * "Importance" plot top X predictors that are significant to the responsor.
+           * "Importance" plot the proximity of the samples.
+           * The data (CSV file) and plot (PDF file) are downloadable.
 
 
 
